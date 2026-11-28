@@ -1,0 +1,26 @@
+:root {
+  --bg-page: #f8fafc;
+  --bg-surface: #ffffff;
+  --text-primary: #0f172a;
+  --border-color: #cbd5e1;
+}
+
+[data-theme="dark"] {
+  --bg-page: #0b1120;
+  --bg-surface: #1e293b;
+  --text-primary: #f8fafc;
+  --border-color: #334155;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: system-ui, sans-serif;
+}
+
+body h1,
+body h2,
+body h3 {
+  color: var(--text-primary);
+}
